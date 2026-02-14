@@ -1,6 +1,17 @@
-import "@/styles/globals.css";
-import type { AppProps } from "next/app";
+import type { AppProps } from 'next/app'
+import Link from 'next/link'
+import '../styles/globals.css'
 
-export default function App({ Component, pageProps }: AppProps) {
-  return <Component {...pageProps} />;
+export default function MyApp({ Component, pageProps }: AppProps) {
+  return (
+    <>
+      <nav>
+        <Link href="/">home</Link>
+        <Link href="/page1">page 1</Link>
+        <Link href="/page2">page 2</Link>
+      </nav>
+
+      <Component {...pageProps} />
+    </>
+  )
 }
